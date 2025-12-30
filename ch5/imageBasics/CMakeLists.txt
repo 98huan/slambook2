@@ -1,6 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
 project(imageBasics)
 
 add_executable(imageBasics imageBasics.cpp)
+find_package(OpenCV REQUIRED)
 # 链接OpenCV库
 target_link_libraries(imageBasics ${OpenCV_LIBS})
 
